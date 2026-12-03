@@ -4,7 +4,7 @@
 import csv, json, os, re
 D = os.path.dirname(os.path.abspath(__file__)); P = os.path.join(D, "..")
 X = json.load(open(f"{P}/x_metrics.json")); O = json.load(open(f"{P}/other_metrics.json"))
-OFFICIAL_X = {"grok", "bot", "xai", "spacexai", "cursor_ai"}
+OFFICIAL_X = {"grok", "bot", "xai", "spacexai", "cursor_ai", "ericzakariasson"}
 def k(n): return f"{n/1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
 def judge(r):
     l, pl = r["link"], r["platform"]
